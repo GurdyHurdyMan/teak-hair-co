@@ -15,8 +15,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23FF4A1C' d='M0 0h32v32H0z'/%3E%3Cpath fill='%2314110F' d='M6 5h20v6h-6v16h-8V11H6z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@500&amp;family=Instrument+Serif:ital@1&amp;family=Inter:wght@400;600&amp;display=swap">
-<link rel="stylesheet" href="styles.css?v=2">
-<script defer src="app.js"></script>
+<link rel="stylesheet" href="styles.css?v=3">
+<script defer src="app.js?v=3"></script>
 </head>
 <body>
 <header><div class="bar"><div class="brand">Teak <span>/</span> Hair Co.</div><button aria-expanded="false" aria-controls="menu" aria-haspopup="dialog">Menu <i aria-hidden="true"></i></button></div></header>
@@ -28,14 +28,23 @@
 <section class="cover">
 <div class="ledger"><span>The appointment book</span><span id="date"></span></div>
 <div class="print">
-<h1>Teak<br>Hair Co.</h1>
-<svg viewBox="0 0 500 480" aria-hidden="true" fill="none"><circle cx="284" cy="227" r="155" fill="#FF4A1C"/><g id="locks" stroke="#14110F" stroke-width="1.6"></g></svg>
+<h1>Teak Hair Co.</h1>
+<canvas aria-hidden="true">TEAK</canvas>
+</div>
+<div class="tools" role="group" aria-label="Hair canvas colours">
+<span>Comb it. Try a colour.</span>
+<button aria-pressed="true" style="--tone:#b34d22">Copper</button>
+<button aria-pressed="false" style="--tone:#39221b">Espresso</button>
+<button aria-pressed="false" style="--tone:#817b71">Ash</button>
+<button aria-pressed="false" style="--tone:#702b51">Plum</button>
 </div>
 <p class="location">Hairdressers in March, Cambridgeshire</p>
 <div class="contact"><p id="status" role="status">Opening hours below</p><a class="cta" href="tel:01354660578">Call 01354 660578 <span aria-hidden="true">↗</span></a></div>
 </section>
+<div class="strip" aria-hidden="true"><div><span>CUTS · COLOUR · BLOW-DRIES · MARCH HIGH STREET · TELEPHONE 01354 660578 · CUTS · COLOUR · BLOW-DRIES · MARCH HIGH STREET · TELEPHONE 01354 660578 · </span><span>CUTS · COLOUR · BLOW-DRIES · MARCH HIGH STREET · TELEPHONE 01354 660578 · CUTS · COLOUR · BLOW-DRIES · MARCH HIGH STREET · TELEPHONE 01354 660578 · </span></div></div>
 <section id="services"><div class="ledger"><span>01 / Services</span><span>In the chair</span></div>
-<div class="spread"><div><h2>Services</h2><p class="note">Three chairs, dark wood mirrors and white walls.</p></div>
+<div class="spread"><div><h2>Services</h2><p class="note">Three chairs, dark wood mirrors and white walls.</p>
+<img class="panel" src="img/teak-scissors.jpg" loading="lazy" width="1080" height="1080" alt="Steel scissors and comb on golden teak"></div>
 <div class="entries">
 <article><h3>Cut</h3><p>Tell us what you’d like to keep and how much you’d like taken off.</p></article>
 <article><h3>Colour</h3><p>Highlights and toner. Call to talk through the shade you have in mind.</p></article>
@@ -56,12 +65,13 @@
 <div class="spread"><h2>4.9 <small>/ 27 reviews</small></h2>
 <div><figure><blockquote>“I needed my hair washed because I have a frozen shoulder. I didn't have an appointment, but popped in on the off chance. A lovely young lady (long blonde hair) happily did this for me. I am so grateful.”</blockquote><figcaption>Nyree Pettifer</figcaption></figure>
 <figure><blockquote>“Thank you so much Rebecca, you listened to what I wanted and I appreciate that and the cut you gave me.”</blockquote><figcaption>Janet Dale</figcaption></figure>
-<figure><blockquote>“Always get a good wash, hair cut and dry here.”</blockquote><figcaption>Unattributed</figcaption></figure></div></div></section>
+</div></div>
+<figure class="band"><img src="img/hair-copper.jpg" alt="" width="1080" height="1080" loading="lazy"><blockquote>“Always get a good wash, hair cut and dry here.”</blockquote><figcaption>Unattributed</figcaption></figure></section>
 <section id="find"><div class="ledger"><span>04 / Find us</span><span>PE15 9JA</span></div>
 <div class="spread"><div><h2>Find us</h2><p class="note">Appointments recommended</p></div>
 <div><address>Teak Hair Co.<br>11 High St, March<br>Cambridgeshire PE15 9JA</address>
 <div class="actions"><a class="cta" href="tel:01354660578">01354 660578 <span aria-hidden="true">↗</span></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Teak+Hair+Co+11+High+St+March+PE15+9JA">Google Maps directions <span aria-hidden="true">↗</span></a></div>
 <p>Wheelchair-accessible entrance, seating and toilet.<br>Cards accepted.</p></div></div></section>
 </main>
-<footer>Concept website — not affiliated with Teak Hair Co. Design by Fenland Designs.</footer>
+<footer>Concept website — not affiliated with Teak Hair Co. Design by Fenland Designs.<br>Imagery is illustrative and will be replaced with the salon's own photographs.</footer>
 </body></html>
