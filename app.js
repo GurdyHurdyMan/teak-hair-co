@@ -239,11 +239,23 @@ function hair(canvas) {
     cancelAnimationFrame(frame);
     if (visible && !reduce.matches) frame=requestAnimationFrame(loop);
   }
+  // The canvas is display:none until 'ready', so the first measurement can be
+  // 0×0 on mobile. Retry until it has a real size, or it stays 300×150 and the
+  // browser stretches the strands.
+  function schedule() {
+    let tries = 0;
+    (function attempt() {
+      if (canvas.clientWidth && canvas.clientHeight) return setup();
+      if (tries++ < 120) requestAnimationFrame(attempt);
+    })();
+  }
   reduce.onchange=()=>{setup();sync()};
   cover.classList.add('ready');
-  new ResizeObserver(setup).observe(canvas);
+  schedule();
+  new ResizeObserver(schedule).observe(canvas);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas);
   document.fonts.ready.then(() => { if (bitmap) setup(); });
+  window.addEventListener('orientationchange', schedule);
 }
 hair(document.querySelector('canvas'));
 
