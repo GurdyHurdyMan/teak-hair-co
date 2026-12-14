@@ -1,7 +1,7 @@
 :root{--ink:#14110f;--paper:#f7f1e6;--red:#ff4a1c;--stone:#d9cfbf;--mono:'IBM Plex Mono',Consolas,monospace;--display:Anton,Impact,'Arial Narrow','Compact fallback',sans-serif;--edge:max(5vw,(100vw - 1360px)/2)}
 @font-face{font-family:'Compact fallback';src:local('Arial Bold'),local('Liberation Sans Bold'),local('DejaVu Sans Bold'),local('Roboto Bold');size-adjust:66%}
 *{box-sizing:border-box}
-html{overflow-x:hidden;scroll-padding-top:80px}
+html{overflow-x:hidden;scroll-padding-top:80px;touch-action:manipulation;-webkit-text-size-adjust:100%}
 body,h1,h2,h3,p,figure,blockquote{margin:0}
 body,dialog{background:var(--paper);color:var(--ink);font:400 1rem/1.55 Inter,Arial,sans-serif}
 body:has(dialog[open]){overflow:hidden}
@@ -32,7 +32,7 @@ h1{font-size:min(18vw,260px);padding:5vw 0}
 canvas,.tools{display:none}
 canvas{display:block;width:100%;aspect-ratio:1.65;height:auto;visibility:hidden}
 .ready h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;padding:0;overflow:hidden}
-.ready canvas{visibility:visible;cursor:ew-resize;touch-action:pan-y pinch-zoom}
+.ready canvas{visibility:visible;cursor:ew-resize;touch-action:pan-y}
 .ready .tools{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px}
 .tools span{width:100%;text-align:center;font:italic 1.65rem/1.1 'Instrument Serif',Georgia,serif}
 .tools button{display:grid;justify-items:center;justify-content:center;gap:8px;min-width:60px;font-size:.68rem;padding:6px 0}
